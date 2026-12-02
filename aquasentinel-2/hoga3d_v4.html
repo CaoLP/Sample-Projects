@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset="utf-8"><title>Hố Ga Thụ Động v4</title>
+<!doctype html><html><head><meta charset="utf-8"><title>Hố Ga Thụ Động v4.1</title>
 <style>
 body{margin:0;background:#eef2f7;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
 #wrap{display:flex;width:1700px;height:1100px}
@@ -12,13 +12,13 @@ table{width:100%;border-collapse:collapse}td{padding:3px 4px;border-bottom:1px s
 #title{position:absolute;left:22px;top:16px;font-weight:800;font-size:22px;color:#0f172a}#title small{display:block;font-weight:500;font-size:13px;color:#475569}
 .leg{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px}.leg span:before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px;background:var(--c)}
 </style></head><body>
-<div id="wrap"><div id="view"><div id="title">HỐ GA THỤ ĐỘNG v4 – Tách dòng 2 đường<small>Lớp "Chặn tận gốc" · mặt cắt 3D kích thước thật (mm) · kéo chuột để xoay</small></div><svg id="ov" width="1150" height="1100"></svg></div>
+<div id="wrap"><div id="view"><div id="title">HỐ GA THỤ ĐỘNG v4.1 – Thứ tự dòng chảy ① → ② → ③<small>Lớp "Chặn tận gốc" · mặt cắt 3D kích thước thật (mm) · kéo chuột để xoay</small></div><svg id="ov" width="1150" height="1100"></svg></div>
 <div id="side">
 <h2>Bộ phận</h2>
 <div class="it"><div class="n">1</div><div><b>Cửa thu hàm ếch</b> ở bó vỉa, song chắn thép chống rác lớn.</div></div>
 <div class="it"><div class="n">2</div><div><b>Lưới Coanda</b> inox wedge-wire, R740, rộng 900, khe 1mm. Nước lọt khe, rác trượt xuống.</div></div>
 <div class="it"><div class="n">3</div><div><b>Giỏ rác inox</b> ~115L. Lưới (2) + giỏ (3) làm thành <b>2 module rút lên</b> có tay cầm, nhấc nắp là rút ra, không chui xuống hố. Nước vượt công suất cũng tràn qua mép lưới → giỏ → hố thu: <b>không làm giảm khả năng thoát nước</b>.</div></div>
-<div class="it"><div class="n">4</div><div><b>Khay hứng</b> dốc 2% về ống đứng D200, gờ tràn cao 80.</div></div>
+<div class="it"><div class="n">4</div><div><b>Khay hứng</b>: <b>toàn bộ</b> nước qua lưới rơi xuống khay, dốc 2% về ống đứng D200 → bể trữ. Gờ tràn cao 80: chỉ khi bể đầy, bóng bịt, nước mới tràn qua gờ xuống hố thu.</div></div>
 <div class="it"><div class="n">5</div><div><b>Bóng phao Ø150</b> trong ống đứng: bể trữ đầy thì nổi lên bịt đế côn.</div></div>
 <div class="it"><div class="n">6</div><div><b>Bể trữ đợt đầu</b>: ống HDPE D600 dài 3m dưới vỉa hè (0,85m³).</div></div>
 <div class="it"><div class="n">7</div><div><b>Ống xả chậm Ø8</b> có rọ lọc, về cống bao → nhà máy XLNT.</div></div>
@@ -27,7 +27,7 @@ table{width:100%;border-collapse:collapse}td{padding:3px 4px;border-bottom:1px s
 <div class="it"><div class="n">10</div><div><b>Ống đo triều Ø21 + công tắc phao</b>: nối vào ống ra phía cống chính (bình thông nhau). Nước trong ống dâng = triều đã vào cống → báo LoRa.</div></div>
 <div class="it"><div class="n">11</div><div><b>ESP32 + LoRa + siêu âm</b> chạy pin: báo giỏ đầy, báo triều, báo tắc.</div></div>
 <div class="it"><div class="n">12</div><div><b>Hố lắng bùn ở tâm đáy</b>: đáy dốc 5% về tâm, hố Ø400 sâu 300 (~38 L) có xô inox đục lỗ, móc quai nhấc lên là xong. Đáy ống ra cao hơn đáy ≥200 để cát kịp lắng.</div></div>
-<div class="note" style="margin:2px 0 4px"><b>Tách dòng theo lưu lượng:</b> mưa thường chỉ đi đường A (qua lưới Coanda + van mỏ vịt). Mưa cực lớn thêm đường B, nên 2 van không nối tiếp, không làm giảm khả năng thoát nước. Triều lên: cả 2 đường đều một chiều.</div>
+<div class="note" style="margin:2px 0 4px"><b>Thứ tự dòng chảy:</b> ① Đầu mưa: mọi nước qua lưới Coanda → khay → ống đứng → bể trữ (sau đó xả chậm về nhà máy XLNT). ② Bể đầy, bóng phao nổi bịt đế côn → nước tràn gờ khay xuống hố thu → <b>đường A</b> qua van mỏ vịt. ③ Mưa cực lớn, đường A không thoát kịp, nước dâng tới cửa tràn → <b>đường B</b> qua cửa lật. Triều lên: cả 2 đường đều một chiều.</div>
 <h2>Tính toán (1 hố ga, cách nhau 30m)</h2>
 <table>
 <tr><td>Diện tích thu: 30m × nửa đường 10m</td><td>300 m²</td></tr>
@@ -53,7 +53,7 @@ table{width:100%;border-collapse:collapse}td{padding:3px 4px;border-bottom:1px s
 <tr class="tot"><td>Tổng (bản đầy đủ)</td><td>36–60</td></tr>
 <tr><td>Bản lắp vào hố ga có sẵn (không bể HDPE, không đào)</td><td>23–40</td></tr>
 </table>
-<div class="leg"><span style="--c:#7c4a1e">Nước đợt đầu (bẩn)</span><span style="--c:#38bdf8">Nước sau (sạch hơn)</span><span style="--c:#22c55e">Dòng thuận</span><span style="--c:#ef4444">Triều dâng ngược (bị chặn)</span></div>
+<div class="leg"><span style="--c:#7c4a1e">Nước đợt đầu (bẩn)</span><span style="--c:#38bdf8">Nước sau (sạch hơn)</span><span style="--c:#0ea5e9">① Vào bể trữ</span><span style="--c:#22c55e">② Đường A</span><span style="--c:#8b5cf6">③ Đường B</span><span style="--c:#ef4444">Triều dâng ngược (bị chặn)</span></div>
 <div class="note">Giá tham khảo thị trường, cần báo giá thật. Số liệu thuỷ lực là tính sơ bộ, phải đo kiểm chứng trên mô hình và hiện trường. Van mỏ vịt, cửa lật vẽ giản lược.</div>
 </div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -114,7 +114,7 @@ for(const z of[-250,50])cyl(31,z-1,z+1,230,-100,tr(0x111827,.5),'z',48);
 // ⑦ ống xả chậm Ø8 → cống bao D400
 cyl(2.5,232,300,-127,-200,pvc,'x');cyl(20,-250,50,300,-140,tr(0x64748b,.4),'z');cyl(10,-250,50,300,-152,dirty,'z');
 // hố thu + ống ra D300
-const sw=tr(0x38bdf8,.28);bx(15,135,-120,-95,-50,50,sw);
+const sw=tr(0x38bdf8,.28);bx(15,135,-120,-116,-50,50,sw);
 cyl(15,15,-135,-100,-30,pvc,'x');cyl(13,-22,-135,-104,-30,tr(0x0e7490,.55),'x');
 // ⑧ đường B: cửa tràn cao D300 + cửa lật nhẹ ở đầu ra vào cống chính
 cyl(15,15,-150,-55,30,pvc,'x');cyl(15,-150,-162,-55,30,pvc,'x');
@@ -135,12 +135,12 @@ bx(40,110,48,52,-55,15,M(0x334155,{metalness:.5}));for(let x=48;x<=102;x+=9)bx(x
 bx(100,116,-30,-18,-50,-44,M(0xf8fafc));bx(102,114,-29,-20,-44,-43.5,green);cyl(2,-32,-36,105,-46,steel,'y');cyl(2,-32,-36,111,-46,steel,'y');cyl(.6,-18,14,113,-47,dark,'y');
 // mũi tên
 const arrow=(a,b,c,h=10,w=7)=>{const d=new THREE.Vector3(...b).sub(new THREE.Vector3(...a)),l=d.length();S.add(new THREE.ArrowHelper(d.normalize(),new THREE.Vector3(...a),l,c,h,w))};
-arrow([-120,30,0],[-30,4,0],0x0ea5e9);arrow([60,-80,48],[60,-98,48],0x0ea5e9);arrow([60,-105,10],[170,-105,10],0x7c4a1e);
-arrow([95,-70,-30],[-120,-70,-30],0x22c55e);arrow([20,-30,30],[-140,-30,30],0x0ea5e9);arrow([-140,-124,-30],[-26,-124,-30],0xef4444);arrow([250,-127,-200],[290,-127,-200],0x7c4a1e);arrow([75,30,-20],[75,45,-20],0x64748b,6,5);
+arrow([-120,30,0],[-30,4,0],0x0ea5e9);arrow([60,-28,30],[60,-66,30],0x0ea5e9);arrow([80,-66,20],[50,-66,20],0x0ea5e9,7,5);arrow([60,-105,10],[170,-105,10],0x7c4a1e);
+arrow([82,-60,-36],[98,-88,-36],0x22c55e,7,5);arrow([12,-100,-46],[-120,-100,-46],0x22c55e);arrow([20,-42,30],[-140,-42,30],0x8b5cf6);arrow([-140,-124,-30],[-26,-124,-30],0xef4444);arrow([250,-127,-200],[290,-127,-200],0x7c4a1e);arrow([75,30,-20],[75,45,-20],0x64748b,6,5);
 const ctl=new THREE.OrbitControls(C,R.domElement);ctl.target.copy(T);ctl.update();
 const ov=document.getElementById('ov'),P=p=>{const v=new THREE.Vector3(...p).project(C);return[(v.x+1)/2*W,(1-v.y)/2*H]};
 const labels=[[1,[3,0,30],[-40,-60]],[2,[30,-22,45],[-60,-30]],[3,[130,-60,38],[60,-30]],[4,[20,-71,45],[-60,10]],[5,[40,-80,8],[-50,40]],[6,[230,-70,40],[50,-40]],[7,[300,-127,-200],[-40,-50]],[8,[-162,-48,30],[-30,-70]],[9,[-12,-100,-21],[-50,60]],[10,[22,-46,-26],[-10,-95]],[11,[108,-24,-44],[50,-50]],[12,[75,-135,0],[60,40]]];
-const dims=[[[15,15,60],[135,15,60],'1200'],[[160,-120,55],[160,0,55],'1200'],[[230,-75,-250],[230,-75,50],'HDPE D600 · L=3000 · 0,85m³'],[[-70,-36,30],[-70,-36,30],'Đường B: tràn khi mưa cực lớn'],[[-80,-125,-30],[-80,-125,-30],'Đường A: mưa thường'],[[-185,-50,50],[-185,-50,50],'Cống chính D1000'],[[300,-110,50],[300,-110,50],'Cống bao D400'],[[75,58,-20],[75,58,-20],'Nắp gang 700×700 (nhấc lên)'],[[60,-18,48],[60,-18,48],'R740 · khe 1mm']];
+const dims=[[[15,15,60],[135,15,60],'1200'],[[160,-120,55],[160,0,55],'1200'],[[230,-75,-250],[230,-75,50],'HDPE D600 · L=3000 · 0,85m³'],[[-95,-12,30],[-95,-12,30],'③ Mưa cực lớn → tràn sang Đường B (cửa lật)'],[[-105,-150,-30],[-105,-150,-30],'② Bể đầy, bóng bịt → tràn gờ khay → Đường A (van mỏ vịt)'],[[-185,-50,50],[-185,-50,50],'Cống chính D1000'],[[300,-110,50],[300,-110,50],'Cống bao D400'],[[75,58,-20],[75,58,-20],'Nắp gang 700×700 (nhấc lên)'],[[205,-30,-45],[205,-30,-45],'① Đầu mưa: mọi nước qua lưới → khay → bể trữ'],[[60,-18,48],[60,-18,48],'R740 · khe 1mm']];
 function draw(){R.render(S,C);let s='';
  for(const[a,b,t]of dims){const[x1,y1]=P(a),[x2,y2]=P(b);if(x1!=x2||y1!=y2)s+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 3"/><circle cx="${x1}" cy="${y1}" r="2.5" fill="#b45309"/><circle cx="${x2}" cy="${y2}" r="2.5" fill="#b45309"/>`;
   s+=`<text x="${(x1+x2)/2}" y="${(y1+y2)/2-7}" font-size="13" font-weight="700" fill="#92400e" text-anchor="middle" paint-order="stroke" stroke="#eef2f7" stroke-width="4">${t}</text>`}
