@@ -70,14 +70,14 @@ const body = [
   // ---------- 5 ----------
   H1('5. Kế hoạch thực hiện'),
   table(['STT', 'Nội dung công việc', 'Thời gian thực hiện', 'Người thực hiện', 'Sản phẩm dự kiến'], [
-    ['1', 'Xác định đề tài, vấn đề nghiên cứu', '01/10 – 10/10/2026', 'Cả nhóm, GVHD', 'Tên đề tài, câu hỏi nghiên cứu, kế hoạch được phê duyệt'],
-    ['2', 'Thu thập tài liệu, xây dựng cơ sở lý luận', '10/10 – 25/10/2026', '[HS 1], [HS 2]', 'Tổng quan tài liệu, bảng so sánh các loại van, lưới lọc'],
-    ['3', 'Xây dựng phương án và thiết kế nghiên cứu', '25/10 – 20/11/2026', '[HS 1]', 'Bản tính thủy lực, mô hình 3D hố ga v1 → v4.1, sơ đồ mạch hộp cứu hộ'],
-    ['4', 'Tiến hành khảo sát/thực nghiệm', '20/11/2026 – 05/01/2027', 'Cả nhóm', 'Trạm nâng cấp, mô hình hố ga 1:5, hộp cứu hộ; số liệu TN1–TN4'],
-    ['5', 'Thu thập, xử lý và phân tích kết quả', '05/01 – 15/01/2027', '[HS 2]', 'Bảng số liệu, biểu đồ, nhận xét'],
-    ['6', 'Hoàn thiện sản phẩm/dự án', '15/01 – 25/01/2027', 'Cả nhóm', 'Hệ thống 3 lớp chạy thử liên kết dữ liệu'],
-    ['7', 'Viết báo cáo nghiên cứu', '25/01 – 05/02/2027', '[HS 1], [HS 2]', 'Báo cáo kết quả, báo cáo tóm tắt'],
-    ['8', 'Hoàn thiện hồ sơ, chuẩn bị báo cáo dự thi', '05/02 – [hạn nộp]', 'Cả nhóm, GVHD', 'Hồ sơ dự thi, poster, nhật ký nghiên cứu, bài thuyết trình'],
+    ['1', 'Xác định đề tài, vấn đề nghiên cứu', '[01/02] – 14/02/2026', 'Cả nhóm, GVHD', 'Tên đề tài, câu hỏi nghiên cứu, kế hoạch được phê duyệt'],
+    ['2', 'Thu thập tài liệu, xây dựng cơ sở lý luận', '14/02 – 25/02/2026', 'Nguyễn Tấn Tuệ', 'Tổng quan tài liệu, bảng so sánh các loại van, lưới lọc'],
+    ['3', 'Xây dựng phương án và thiết kế nghiên cứu', '25/02 – 20/04/2026', 'Nguyễn Tấn Tuệ', 'Bản tính thủy lực, mô hình 3D hố ga v1 → v4.1, sơ đồ mạch hộp cứu hộ'],
+    ['4', 'Tiến hành khảo sát/thực nghiệm', '20/04 – 05/06/2026', 'Cả nhóm', 'Trạm nâng cấp, mô hình hố ga 1:5, hộp cứu hộ; số liệu TN1–TN4'],
+    ['5', 'Thu thập, xử lý và phân tích kết quả', '05/06 – 15/08/2026', 'Nguyễn Tấn Tường', 'Bảng số liệu, biểu đồ, nhận xét'],
+    ['6', 'Hoàn thiện sản phẩm/dự án', '15/08 – 23/10/2026', 'Cả nhóm', 'Hệ thống 3 lớp chạy thử liên kết dữ liệu'],
+    ['7', 'Viết báo cáo nghiên cứu', '23/10 – 08/11/2026', 'Nguyễn Tấn Tường', 'Báo cáo kết quả, báo cáo tóm tắt'],
+    ['8', 'Hoàn thiện hồ sơ, chuẩn bị báo cáo dự thi', '18/11/2026', 'Cả nhóm, GVHD', 'Hồ sơ dự thi, poster, nhật ký nghiên cứu, bài thuyết trình'],
   ], [1.1, 4.4, 3.2, 2.6, 4.7], { aligns: [AlignmentType.CENTER, L, AlignmentType.CENTER, AlignmentType.CENTER, L] }),
   P('*Mốc thời gian dự kiến, điều chỉnh theo lịch của nhà trường và Sở GDĐT.*', { before: 40 }),
 
