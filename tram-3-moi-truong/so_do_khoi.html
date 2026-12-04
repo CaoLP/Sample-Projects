@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#fff}svg{font-family:Arial,Helvetica,sans-serif}</style></head><body>
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+<marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b45309"/></marker></defs>
+<rect width="1600" height="900" fill="#fff"/>
+<text x="800" y="50" text-anchor="middle" font-size="34" font-weight="bold" fill="#0f172a">Trạm quan trắc đô thị 3 môi trường – sơ đồ khối</text>
+<text x="800" y="84" text-anchor="middle" font-size="19" fill="#475569">Mỗi trụ là 1 nút ESP32 + LoRa + pin mặt trời, đặt đúng chỗ của nó; dùng chung gateway, máy chủ và app của AquaSentinel</text>
+
+<!-- pillars -->
+<g font-size="17" fill="#0f172a">
+ <rect x="60" y="130" width="440" height="190" rx="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+ <text x="85" y="168" font-size="24" font-weight="bold" fill="#0369a1">TRỤ KHÔNG KHÍ (mới)</text>
+ <text x="85" y="200">Gắn trụ đèn, cao 2,5–3 m, trong lồng thông gió</text>
+ <text x="85" y="230">• Bụi PM1 / PM2.5 / PM10 (PMS7003)</text>
+ <text x="85" y="258">• Nhiệt độ, độ ẩm (SHT31) • CO2 (MH-Z19C)</text>
+ <text x="85" y="286">• Hiệu chỉnh bụi theo độ ẩm</text>
+ <text x="85" y="310" fill="#475569">Gửi mỗi 5 phút</text>
+
+ <rect x="60" y="355" width="440" height="190" rx="16" fill="#ecfccb" stroke="#65a30d" stroke-width="3"/>
+ <text x="85" y="393" font-size="24" font-weight="bold" fill="#4d7c0f">TRỤ ĐẤT (mới)</text>
+ <text x="85" y="425">Cắm ở bồn cây, dải cây xanh ven đường</text>
+ <text x="85" y="455">• Độ ẩm, nhiệt độ đất</text>
+ <text x="85" y="483">• Độ dẫn điện EC, pH (cảm biến RS485)</text>
+ <text x="85" y="511">• Chỉ cấp điện cảm biến khi đo</text>
+ <text x="85" y="535" fill="#475569">Gửi mỗi 15 phút</text>
+
+ <rect x="60" y="580" width="440" height="190" rx="16" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+ <text x="85" y="618" font-size="24" font-weight="bold" fill="#1d4ed8">TRỤ NƯỚC (AquaSentinel có sẵn)</text>
+ <text x="85" y="650">Đặt ở rãnh, cống, kênh</text>
+ <text x="85" y="680">• Nhiệt độ, TDS, độ đục, lưu lượng, mực nước</text>
+ <text x="85" y="708">• Vũ lượng kế (lượng mưa)</text>
+ <text x="85" y="736">• Bơm lấy mẫu bằng chứng</text>
+</g>
+
+<!-- arrows to gateway -->
+<g stroke="#475569" stroke-width="4" fill="none" marker-end="url(#ar)">
+ <path d="M500 225 C 600 225, 600 440, 680 445"/>
+ <path d="M500 450 L 680 450"/>
+ <path d="M500 675 C 600 675, 600 460, 680 455"/>
+</g>
+<text x="590" y="430" text-anchor="middle" font-size="18" font-weight="bold" fill="#475569">LoRa</text>
+
+<rect x="680" y="380" width="230" height="140" rx="16" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+<text x="795" y="425" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f172a">GATEWAY</text>
+<text x="795" y="455" text-anchor="middle" font-size="17" fill="#334155">ESP32 số 2 (có sẵn)</text>
+<text x="795" y="482" text-anchor="middle" font-size="17" fill="#334155">LoRa → JSON → MQTT</text>
+<path d="M910 450 L 990 450" stroke="#475569" stroke-width="4" marker-end="url(#ar)"/>
+
+<rect x="990" y="330" width="260" height="240" rx="16" fill="#0b3c49"/>
+<text x="1120" y="372" text-anchor="middle" font-size="22" font-weight="bold" fill="#fff">MÁY CHỦ + AI</text>
+<g font-size="16" fill="#e2e8f0"><text x="1010" y="405">• Lưu dữ liệu 3 trụ</text><text x="1010" y="433">• Hiệu chuẩn, phát hiện trôi số</text><text x="1010" y="461">• Phân tích chuỗi bụi → mưa</text><text x="1010" y="489">  → nước (analyze_chain.py)</text><text x="1010" y="517">• Tách mưa / xả thải</text><text x="1010" y="545">• Sinh cảnh báo, hành động</text></g>
+
+<g stroke="#475569" stroke-width="4" fill="none" marker-end="url(#ar)">
+ <path d="M1250 380 L 1300 300"/><path d="M1250 450 L 1300 450"/><path d="M1250 520 L 1300 600"/>
+</g>
+<g font-size="17">
+ <rect x="1300" y="235" width="285" height="110" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+ <text x="1316" y="270" font-weight="bold" fill="#92400e">App người dân</text><text x="1316" y="298" fill="#78350f">Bản đồ chất lượng môi</text><text x="1316" y="322" fill="#78350f">trường từng tuyến phố</text>
+ <rect x="1300" y="395" width="285" height="110" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+ <text x="1316" y="430" font-weight="bold" fill="#92400e">Web cơ quan quản lý</text><text x="1316" y="458" fill="#78350f">Điểm nóng, mẫu bằng chứng,</text><text x="1316" y="482" fill="#78350f">dữ liệu 3 môi trường</text>
+ <rect x="1300" y="555" width="285" height="130" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+ <text x="1316" y="590" font-weight="bold" fill="#991b1b">Hành động</text><text x="1316" y="618" fill="#7f1d1d">Tưới cây, phun dập bụi</text><text x="1316" y="644" fill="#7f1d1d">Báo trường học khi bụi cao</text><text x="1316" y="670" fill="#7f1d1d">Báo hố ga / cửa xả trước mưa</text>
+</g>
+
+<!-- chain -->
+<rect x="60" y="800" width="1510" height="76" rx="14" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+<text x="90" y="846" font-size="22" font-weight="bold" fill="#92400e">Câu hỏi chính:</text>
+<g font-size="21" font-weight="bold">
+ <text x="290" y="846" fill="#0369a1">KHÔNG KHÍ (bụi lắng)</text>
+ <text x="720" y="846" fill="#4d7c0f">ĐẤT, MẶT ĐƯỜNG (tích tụ)</text>
+ <text x="1190" y="846" fill="#1d4ed8">NƯỚC (mưa cuốn đi)</text>
+</g>
+<g stroke="#b45309" stroke-width="4" marker-end="url(#ar2)"><line x1="555" y1="839" x2="700" y2="839"/><line x1="1015" y1="839" x2="1170" y2="839"/></g>
+</svg></body></html>
