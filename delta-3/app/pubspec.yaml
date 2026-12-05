@@ -1,0 +1,56 @@
+name: aqua_sentinel_ai
+description: DELTA-3 - Phát hiện sớm, Chặn tận gốc, Cảnh báo kịp thời.
+publish_to: "none"
+version: 1.1.0+2
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.5
+  http: ^1.6.0
+  http_parser: ^4.1.2
+
+  mqtt_client: ^10.11.11
+
+  flutter_map: ^8.3.1
+  latlong2: ^0.10.1
+  geolocator: ^14.0.3
+
+  image_picker: ^1.2.3
+  camera: ^0.12.0+2
+
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_native_splash: 2.4.7
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/aqua_sentinel_ai_emblem.png
+    - assets/images/delta3_mark.png
+
+flutter_native_splash:
+  color: "#031B3B"
+  image: assets/images/aqua_sentinel_ai_emblem.png
+
+  android: true
+  ios: false
+  web: true
+
+  fullscreen: true
+
+  android_12:
+    color: "#031B3B"
+    image: assets/images/aqua_sentinel_ai_emblem.png
+    icon_background_color: "#031B3B"
